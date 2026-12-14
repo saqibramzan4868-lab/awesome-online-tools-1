@@ -854,5 +854,13 @@
     "name": "TrueDraft CAD",
     "pricing": "Freemium",
     "url": "https://www.truedraftcad.com/"
+  },
+  {
+    "category": "Writing Tools",
+    "description": "Generate copy-ready Instagram captions by mood, occasion and tone.",
+    "featured": false,
+    "name": "Best IG Captions Caption Generator",
+    "pricing": "Free",
+    "url": "https://bestigcaptions.com/instagram-caption-generator/"
   }
 ]
